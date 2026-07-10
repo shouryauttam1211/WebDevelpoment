@@ -5,7 +5,7 @@ const { Schema } = mongoose;
 
 async function main() {
 
-    await mongoose.connect("mongodb+srv://coderarmy:shouryauttam1211@coderarmy.z7fkjpf.mongodb.net/Bookstore");
+    await mongoose.connect("mongodb+srv://password@coderarmy.z7fkjpf.mongodb.net/Bookstore");
 
     const userSchema = new Schema({
         name: String,
