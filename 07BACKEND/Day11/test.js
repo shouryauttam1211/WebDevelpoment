@@ -2,7 +2,7 @@ const { MongoClient } = require("mongodb");
 
 // Connection URL
 const url =
-  "mongodb+srv://coderarmy:shouryauttam1211@coderarmy.z7fkjpf.mongodb.net/?retryWrites=true&w=majority&appName=coderarmy";
+  "mongodb+srv://coderarmy:password@coderarmy.z7fkjpf.mongodb.net/?retryWrites=true&w=majority&appName=coderarmy";
 
 const client = new MongoClient(url);
 
