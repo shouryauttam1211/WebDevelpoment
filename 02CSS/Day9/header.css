@@ -1,0 +1,153 @@
+*{
+    margin:0;
+}
+
+.off{
+    position:absolute;
+    font-size: 20px;
+    color: white;
+    background-color:rgb(224, 19, 19, 0.6);
+    top: 220px;
+    left:30px;
+    border-radius: 2px;
+}
+
+.image{
+    position:relative;
+}
+
+body{
+    background-color: rgb(243, 249, 249);
+}
+
+.card:hover{
+    background-color: white;
+    border-color: white;
+    border-radius: 10px;
+}
+
+.card{
+    display: inline-block;
+    margin-left:10px;
+    margin-top:10px;
+    cursor:pointer; 
+    border:10px solid rgb(243, 249, 249);
+}
+
+.box{
+    display:inline-block;
+}
+
+
+.image{
+    height:250px;
+    width:auto;
+    border-radius: 10px;
+}
+
+
+
+.name{
+    font-size:20px;
+    font-weight: bold;
+}
+
+.restaurant{
+    position:relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.rating{
+    background-color: green;
+    height: 15px;
+    padding:3px;
+    border-radius: 10px;
+    position: absolute;
+    right:5px;
+    color:white;
+}
+
+.food{
+    position:relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.price{
+    
+    height: 15px;
+    padding:3px;
+    border-radius: 10px;
+    position: absolute;
+    right:5px;
+}
+    
+
+.location{
+    position:relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.distance{
+    
+    height: 15px;
+    padding:3px;
+    border-radius: 10px;
+    position: absolute;
+    right:5px;
+    
+}
+
+.foodname{
+    font-size:20px;
+    font-weight:lighter;
+}
+
+.locate{
+    font-size:20px;
+    font-weight:lighter;
+}
+
+.distance{
+    font-size:20px;
+    font-weight:bolder;
+}
+
+
+/* Header */
+
+.head{
+    background-color: white;
+}
+
+.first,.second{
+    margin-left: 200px;
+}
+
+.brand{
+    margin-right:50px;
+    color:red;
+    font-weight: bold;
+    font-size:30px;
+}
+
+.searching{
+    height: 30px;
+    width:300px;
+    margin-right: 50px;
+    position:relative;
+    bottom:15px;
+}
+
+button{
+    height: 50px;
+    width:80px;
+    position: relative;
+    bottom:10px;
+    font-size:15px;
+    margin-right: 50px;
+    background-color: white;
+    border:none;
+}

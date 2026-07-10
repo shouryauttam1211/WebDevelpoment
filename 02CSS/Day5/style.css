@@ -1,0 +1,23 @@
+.first{
+    background-color: yellow;
+    height:100px;
+    width:100px;
+    margin:20px;
+}
+
+.second{
+    background-color: aqua;
+    height:200px;
+    width:200px;
+    margin:20px;
+}
+
+span{
+    display:block;
+    background-color: green;
+    margin:20px;
+    height:100px;
+    width:100px;
+    
+
+}

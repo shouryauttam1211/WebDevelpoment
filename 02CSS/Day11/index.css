@@ -1,0 +1,39 @@
+.container{
+    background-color: aquamarine;
+    height:700px;
+    display:flex;
+    flex-direction:row;
+    align-items: start;
+    justify-content:start;
+    flex-wrap:wrap;
+}
+
+.box{
+    height: 150px;
+    width:150px;
+    border: 5px solid black;
+    margin:5px;
+}
+
+.box1{
+    background-color: red;
+    /* flex-grow:3; */
+    flex-basis:300px;
+}
+
+.box2{
+    background-color: blue;
+    order:-1;
+    /* flex-grow:4; */
+    align-self:flex-end;
+}
+
+.box3{
+    background-color: orange;
+    /* flex-grow:2; */
+}
+
+.box4{
+    background-color: yellow;
+    /* flex-grow:1; */
+}

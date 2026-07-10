@@ -1,0 +1,38 @@
+h1{
+    background-color: aqua;
+    border-width: 10px;
+    border-style:solid;
+    border-color: red;
+    padding:5px;
+    width:50vw;
+    height:35px;
+    border-radius:20px;
+    margin:20px;
+}
+
+ul{
+    background-color: pink;
+    margin:40px;
+} 
+
+h2{
+    border: 5px green solid;
+    border-radius: 20px;
+    height:100px;
+    width:100px;
+    padding:10px; 
+    margin:10px;
+    box-sizing: border-box; 
+
+}
+
+p{
+    border-width: 5px;
+    border-style:solid;
+    border-color: brown;
+    padding:10px;
+    background-color: aqua;
+    width:300px;
+    height:100px;
+    margin:10px 20px 30px 40px;
+}

@@ -1,0 +1,34 @@
+ h1{
+    background-color: rgb(186, 103, 103);
+ }
+
+ /* *{
+    background-color: darkkhaki;
+ } */
+ h1,h2{
+    font-style:italic;
+ }
+
+ h1[draggable="true"]{
+    background-color: brown;
+ }
+
+ h2[contenteditable="true"]{
+    background-color: rgb(33, 112, 112);
+ }
+
+ section p{
+    background-color: crimson;
+ }
+
+ section > p {  
+    font-style:italic;
+ }
+
+ h1{
+    color:hsl(10, 30%,60%)
+ }
+ body{
+    background-image: url(./imm.jpg );
+    background-size: cover;
+ }
